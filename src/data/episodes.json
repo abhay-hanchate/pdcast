@@ -1,0 +1,90 @@
+[
+  {
+    "id": "chalamet", "name": ["Timothée", "Chalamet"], "year": 1995, "yearLabel": "1995", "life": "Born in New York, 1995. Still alive, just busy.",
+    "title": "Painted controllers",
+    "note": "Before the films there was a small YouTube channel where a teenager showed off the game controllers he had painted. One YouTuber to another, I had to ask.",
+    "intro": "Hi. I'm Moxie Varga, and this is Dead Air. Tonight's chair is for Timothée Chalamet. He's alive. He's just not coming.",
+    "questions": [
+      { "text": "You had a YouTube channel where you painted game controllers. Do you still have one?", "silence": 4 },
+      { "text": "You've been Bob Dylan, Willy Wonka, and a space messiah. Who was the hardest to stop being?", "silence": 4.5 },
+      { "text": "When a room goes quiet, do you fill it, or do you wait?", "silence": 5.5 }
+    ]
+  },
+  {
+    "id": "jordan", "name": ["Michael", "Jordan"], "year": 1963, "yearLabel": "1963", "life": "Born in Brooklyn, 1963. Alive, and probably golfing.",
+    "title": "The bus",
+    "note": "In 1994 the best basketball player alive was riding a bus around the American South, trying to hit a curveball. I wanted to talk about the bus.",
+    "intro": "This is Dead Air. The chair is out for Michael Jordan. I bought a taller one.",
+    "questions": [
+      { "text": "You left basketball to ride a bus through the minor leagues. What did you do on the bus?", "silence": 4.5 },
+      { "text": "You retired three times. Which one did you believe?", "silence": 4 },
+      { "text": "What's the last thing you lost at? And have you asked for a rematch?", "silence": 5 }
+    ]
+  },
+  {
+    "id": "ali", "name": ["Muhammad", "Ali"], "year": 1942, "yearLabel": "1942", "life": "Louisville, 1942, to Scottsdale, 2016.",
+    "title": "The first morning",
+    "note": "He refused the draft and lost more than three years of his best boxing. Everybody asks about the refusal. I asked about the morning after.",
+    "intro": "This is Dead Air. Tonight, Muhammad Ali. I have never been this nervous about an empty chair.",
+    "questions": [
+      { "text": "You said no to the draft, and they took your title. What did you do the next morning?", "silence": 5 },
+      { "text": "Did you write the rhymes before the fight, or in the car on the way there?", "silence": 4 },
+      { "text": "You out-talked everyone alive. Then your own voice went quiet. What did you hear?", "silence": 7 }
+    ]
+  },
+  {
+    "id": "kahlo", "name": ["Frida", "Kahlo"], "year": 1907, "yearLabel": "1907", "life": "Coyoacán, 1907 to 1954.",
+    "title": "A mirror above the bed",
+    "note": "After the bus crash she painted lying down, with a mirror fixed overhead. That is a lot of hours with one face.",
+    "intro": "This is Dead Air. The chair is for Frida Kahlo. I put flowers on it. Then I moved them, so she could sit.",
+    "questions": [
+      { "text": "You painted lying down, with a mirror above the bed. What did you look at when you were tired of your own face?", "silence": 5 },
+      { "text": "You told people you were born in 1910, with the revolution. What else did you round up?", "silence": 4 },
+      { "text": "Did the monkeys ever sit still?", "silence": 5 }
+    ]
+  },
+  {
+    "id": "tesla", "name": ["Nikola", "Tesla"], "year": 1856, "yearLabel": "1856", "life": "Smiljan, 1856, to New York, 1943.",
+    "title": "The white pigeon",
+    "note": "In 1899 his receiver in Colorado picked up a rhythm, and he decided it came from another planet. He is the only guest who might understand static better than I do.",
+    "intro": "This is Dead Air. Tonight, Nikola Tesla. If anyone could reach us from out there, I'd bet on him.",
+    "questions": [
+      { "text": "In Colorado you picked up a signal, and decided it came from another planet. What did it sound like?", "silence": 5.5 },
+      { "text": "I just got my electricity bill. Is there anything you'd like to say?", "silence": 4 },
+      { "text": "There was one white pigeon you loved more than the others. Did she have a name?", "silence": 6 }
+    ]
+  },
+  {
+    "id": "lovelace", "name": ["Ada", "Lovelace"], "year": 1815, "yearLabel": "1815", "life": "London, 1815 to 1852.",
+    "title": "No machine to run it on",
+    "note": "She published a program in 1843 for a computer that never got built. I can't get mine to run and I have the computer.",
+    "intro": "This is Dead Air. The chair is for Ada Lovelace. This microphone is, technically, her fault.",
+    "questions": [
+      { "text": "You wrote a program for a machine that was never built. How did you check it?", "silence": 4.5 },
+      { "text": "Your mother taught you mathematics so you wouldn't turn into your father. Did it work?", "silence": 4.5 },
+      { "text": "You said a machine might write music one day. It does now. Do you want to hear some?", "silence": 6 }
+    ]
+  },
+  {
+    "id": "leonardo", "name": ["Leonardo", "da Vinci"], "year": 1452, "yearLabel": "1452", "life": "Vinci, 1452, to Amboise, 1519.",
+    "title": "The woodpecker's tongue",
+    "note": "One of his to-do lists says to describe the tongue of the woodpecker. No reason given. I have thought about it every day since I read it.",
+    "intro": "This is Dead Air. Tonight, Leonardo da Vinci. He was famous for not finishing things, so he'll fit in here.",
+    "questions": [
+      { "text": "You left yourself a note to describe the tongue of the woodpecker. Did you ever get to it?", "silence": 5 },
+      { "text": "You carried the Mona Lisa around for years. What were you still fixing?", "silence": 4.5 },
+      { "text": "You wrote everything backwards. Who were you hiding it from?", "silence": 5.5 }
+    ]
+  },
+  {
+    "id": "cleopatra", "name": ["Cleopatra", "VII"], "year": -69, "yearLabel": "69 BC", "life": "Alexandria, 69 BC to 30 BC.",
+    "title": "The other side's version",
+    "note": "Nearly everything written about her came from the people who beat her. This is the furthest back the dial goes, and the longest silence I have recorded.",
+    "intro": "This is Dead Air. The last chair is for Cleopatra. The signal has a long way to come, so I'll wait.",
+    "questions": [
+      { "text": "They say you were the first in your family to bother learning Egyptian. What was the first thing you said?", "silence": 5 },
+      { "text": "All we have of your face is coins and arguments. What did we get wrong?", "silence": 5 },
+      { "text": "Everyone who wrote about you worked for the other side. Who should I have read?", "silence": 9 }
+    ]
+  }
+]

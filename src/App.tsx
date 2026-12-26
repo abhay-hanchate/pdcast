@@ -1,4 +1,5 @@
 import { useCallback, useState } from 'react'
+import { Dial } from './components/dial'
 import { Signal } from './components/signal'
 import { TopBar } from './components/top-bar'
 import { episodes } from './data/episodes'
@@ -18,6 +19,7 @@ export function App() {
         <Hero ready={ready} />
         {episodes.map((e) => <Guest key={e.id} episode={e} />)}
       </main>
+      <Dial />
     </>
   )
 }

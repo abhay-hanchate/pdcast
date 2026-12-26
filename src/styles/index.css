@@ -1,0 +1,35 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/anybody/standard.css';
+@import '@fontsource-variable/schibsted-grotesk';
+
+/* Words beside the picture. Anything narrower or taller gets words below it. The engine asks the same question. */
+@custom-variant wide (@media (width >= 48rem) and (aspect-ratio >= 1));
+/* Phones on their side. */
+@custom-variant short (@media (height < 32rem) and (aspect-ratio >= 1));
+
+@theme {
+  --color-signal: #1722e8;
+  --color-paper: #f4f6ff;
+  --color-haze: #dfe4ff;
+  --font-display: 'Anybody Variable', 'Arial Black', sans-serif;
+  --font-sans: 'Schibsted Grotesk Variable', system-ui, sans-serif;
+  --ease-tape: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+:root {
+  --ink-top: #f4f6ff;
+  --ink-bottom: #f4f6ff;
+  --needle: 0;
+  color-scheme: light;
+}
+
+@layer base {
+  html { background: var(--color-signal); -webkit-text-size-adjust: 100%; }
+  body { margin: 0; font-family: var(--font-sans); font-size: 1.0625rem; color: var(--color-paper); -webkit-font-smoothing: antialiased; }
+  ::selection { background: var(--ink, #f4f6ff); color: var(--field, #1722e8); }
+  :focus-visible { outline: 3px solid currentColor; outline-offset: 4px; border-radius: 4px; }
+}
+
+@layer components {
+  .display { font-family: var(--font-display); font-weight: 900; line-height: 0.92; letter-spacing: -0.035em; }
+}

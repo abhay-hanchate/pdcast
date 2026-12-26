@@ -1,6 +1,7 @@
 @import 'tailwindcss';
 @import '@fontsource-variable/anybody/standard.css';
 @import '@fontsource-variable/schibsted-grotesk';
+@import './dialog.css' layer(components);
 
 /* Words beside the picture. Anything narrower or taller gets words below it. The engine asks the same question. */
 @custom-variant wide (@media (width >= 48rem) and (aspect-ratio >= 1));

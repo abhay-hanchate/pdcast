@@ -1,6 +1,8 @@
 import { useCallback, useState } from 'react'
 import { Signal } from './components/signal'
 import { TopBar } from './components/top-bar'
+import { episodes } from './data/episodes'
+import { Guest } from './sections/guest'
 import { Hero } from './sections/hero'
 
 const ignore = () => {}
@@ -14,6 +16,7 @@ export function App() {
       <TopBar />
       <main>
         <Hero ready={ready} />
+        {episodes.map((e) => <Guest key={e.id} episode={e} />)}
       </main>
     </>
   )

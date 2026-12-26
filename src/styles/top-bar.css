@@ -1,0 +1,2 @@
+.top-bar { transition: background-color 0.2s; }
+[data-covered] .top-bar { background: var(--color-haze); }

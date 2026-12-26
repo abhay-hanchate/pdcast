@@ -8,6 +8,7 @@
 @import './dial.css' layer(components);
 @import './episodes.css' layer(components);
 @import './dialog.css' layer(components);
+@import './fallback.css' layer(components);
 
 /* Words beside the picture. Anything narrower or taller gets words below it. The engine asks the same question. */
 @custom-variant wide (@media (width >= 48rem) and (aspect-ratio >= 1));
@@ -39,4 +40,9 @@
 
 @layer components {
   .display { font-family: var(--font-display); font-weight: 900; line-height: 0.92; letter-spacing: -0.035em; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  /* Off, not merely very short: a transition on font-size would spoil the title's measurements. */
+  *, *::before, *::after { animation: none !important; transition: none !important; }
 }

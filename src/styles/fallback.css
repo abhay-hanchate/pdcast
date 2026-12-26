@@ -1,0 +1,10 @@
+/* No WebGL: plain colour stations. */
+[data-plain] .station { background: var(--field); }
+[data-plain] .signal { display: none; }
+[data-plain] :is(.beat-one, .premise span) { opacity: 1; }
+[data-plain] .beat-two { display: none; }
+
+/* Nothing to wait for when motion is reduced. */
+@media (prefers-reduced-motion: reduce) {
+  .premise span { opacity: 1; }
+}

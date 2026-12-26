@@ -1,0 +1,7 @@
+.sheet[data-state='open'] { animation: sheet-in 0.55s var(--ease-tape); }
+.sheet[data-state='closed'] { animation: sheet-in 0.25s ease-in reverse; }
+.sheet-veil[data-state='open'] { animation: veil 0.3s; }
+.sheet-veil[data-state='closed'] { animation: veil 0.25s reverse; }
+
+@keyframes sheet-in { from { transform: translateX(100%); } }
+@keyframes veil { from { opacity: 0; } }

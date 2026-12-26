@@ -1,3 +1,16 @@
+import { useCallback, useState } from 'react'
+import { Signal } from './components/signal'
+
+const ignore = () => {}
+
 export function App() {
-  return <h1>Dead Air</h1>
+  const [, setReady] = useState(false)
+  const onReady = useCallback(() => setReady(true), [])
+  return (
+    <>
+      <Signal onProgress={ignore} onReady={onReady} />
+      <main>
+      </main>
+    </>
+  )
 }

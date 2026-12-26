@@ -1,0 +1,11 @@
+/* Words dissolve with their station instead of sliding under the bar. */
+.leaves { opacity: calc(1 - var(--out, 0) * 1.9); }
+
+.title { line-height: 0.78; padding-bottom: 0.04em; clip-path: inset(100% 0 -5% 0); }
+.title[data-open='true'] { clip-path: inset(-10% 0 -5% 0); transition: clip-path 1.3s 0.25s var(--ease-tape); }
+.title [data-row]:nth-child(3) { line-height: 0.92; }
+.hero-copy { opacity: 0; }
+.hero-copy[data-open='true'] { opacity: 1; transition: opacity 1s 0.9s; }
+
+/* Each word comes up to full strength as the needle passes it. */
+.premise span { opacity: clamp(0.3, (var(--p) - 0.24 - var(--at) * 0.52) * 16, 1); }

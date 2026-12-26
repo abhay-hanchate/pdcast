@@ -5,6 +5,7 @@ import { TopBar } from './components/top-bar'
 import { episodes } from './data/episodes'
 import { Guest } from './sections/guest'
 import { Hero } from './sections/hero'
+import { Host } from './sections/host'
 
 const ignore = () => {}
 
@@ -18,6 +19,7 @@ export function App() {
       <main>
         <Hero ready={ready} />
         {episodes.map((e) => <Guest key={e.id} episode={e} />)}
+        <Host />
       </main>
       <Dial />
     </>

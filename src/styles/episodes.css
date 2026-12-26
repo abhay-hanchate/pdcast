@@ -1,0 +1,6 @@
+.row::before { content: ''; position: absolute; inset: 0; z-index: -1; background: var(--field); transform: scaleY(0); transition: transform 0.35s var(--ease-tape); }
+@media (hover: hover) {
+  .row:hover { color: var(--ink); }
+  .row:hover::before { transform: none; }
+}
+.row { isolation: isolate; transition: color 0.2s; }

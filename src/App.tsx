@@ -3,6 +3,7 @@ import { Dial } from './components/dial'
 import { Signal } from './components/signal'
 import { TopBar } from './components/top-bar'
 import { episodes } from './data/episodes'
+import { Episodes } from './sections/episodes'
 import { Guest } from './sections/guest'
 import { Hero } from './sections/hero'
 import { Host } from './sections/host'
@@ -20,6 +21,7 @@ export function App() {
         <Hero ready={ready} />
         {episodes.map((e) => <Guest key={e.id} episode={e} />)}
         <Host />
+        <Episodes />
       </main>
       <Dial />
     </>

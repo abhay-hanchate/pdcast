@@ -5,6 +5,7 @@
 @import './top-bar.css' layer(components);
 @import './guest.css' layer(components);
 @import './dial.css' layer(components);
+@import './episodes.css' layer(components);
 @import './dialog.css' layer(components);
 
 /* Words beside the picture. Anything narrower or taller gets words below it. The engine asks the same question. */

@@ -9,14 +9,17 @@ import { Guest } from './sections/guest'
 import { Hero } from './sections/hero'
 import { Host } from './sections/host'
 
-const ignore = () => {}
-
 export function App() {
   const [ready, setReady] = useState(false)
+  const [loaded, setLoaded] = useState(0)
   const onReady = useCallback(() => setReady(true), [])
   return (
     <>
-      <Signal onProgress={ignore} onReady={onReady} />
+      <Signal onProgress={setLoaded} onReady={onReady} />
+      <div className="warmup" data-done={ready} role="status">
+        <span style={{ transform: `scaleX(${loaded})` }} />
+        {!ready && <p className="sr-only">Loading Dead Air</p>}
+      </div>
       <TopBar />
       <main>
         <Hero ready={ready} />

@@ -1,0 +1,4 @@
+/* Loading is a flat line growing across the screen. */
+.warmup { position: fixed; inset: 0; z-index: 40; pointer-events: none; }
+.warmup span { position: absolute; inset-inline: 0; top: 50%; height: 3px; background: var(--color-paper); transform-origin: left; transition: transform 0.4s var(--ease-tape), opacity 0.5s 0.3s; }
+.warmup[data-done='true'] span { opacity: 0; }

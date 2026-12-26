@@ -1,0 +1,9 @@
+/* The name opens up like a station coming into tune. */
+.guest-name { letter-spacing: -0.012em; font-size: clamp(2.6rem, 12.5vw, 5.5rem); font-stretch: calc(68% + 26% * var(--p)); }
+@media (width >= 48rem) and (aspect-ratio >= 1) { .guest-name { font-size: min(clamp(3.4rem, 7.9vw, 10rem), 15svh); font-stretch: calc(66% + 30% * var(--p)); } }
+
+.beat-one { opacity: clamp(0, (0.5 - var(--p)) * 22, 1); }
+.beat-two { opacity: clamp(0, (var(--p) - 0.5) * 22, 1); }
+.caption { animation: speak 0.5s var(--ease-tape); }
+
+@keyframes speak { from { opacity: 0; } }
